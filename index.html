@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artur — AI-native full-stack разработчик · сайты, боты, AI-автоматизация</title>
+  <meta name="description" content="Artur — AI-native full-stack разработчик. Собираю веб-приложения, Telegram-ботов, RAG-ассистентов и AI-автоматизацию для бизнеса: FastAPI, PostgreSQL, Next.js. Быстро, с тестами и доведением до продакшена.">
+  <meta name="theme-color" content="#070b10">
+  <meta property="og:title" content="Artur — AI-native full-stack разработчик">
+  <meta property="og:description" content="Веб-приложения, Telegram-боты, RAG-ассистенты и AI-автоматизация. От идеи до деплоя.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Artur — на главную">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">artur<em>.dev</em></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#work">Кейсы</a>
+        <a href="#stack">Стек</a>
+        <a href="#process">Процесс</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small btn-primary" href="#contact">Обсудить задачу</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          Открыт к проектам · удалённо · RU / EN
+        </div>
+        <h1 class="hero-title reveal">
+          Собираю <span class="gradient-text">работающие продукты</span> с ИИ.<br>
+          Быстро — но не халтурно.
+        </h1>
+        <p class="hero-lead reveal">
+          AI-native full-stack разработчик. Беру задачу от идеи до продакшена:
+          <strong>FastAPI + PostgreSQL</strong> на бэкенде, <strong>Next.js + TypeScript</strong> на фронте,
+          Telegram-боты, RAG-ассистенты и автоматизация процессов.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary btn-large" href="#contact">Обсудить задачу</a>
+          <a class="btn btn-ghost btn-large" href="#work">Смотреть кейсы <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-stats reveal" aria-label="Ключевые факты">
+          <div class="stat">
+            <strong>400+</strong>
+            <span>автотестов в ключевых проектах</span>
+          </div>
+          <div class="stat">
+            <strong>6</strong>
+            <span>разобранных кейсов в портфолио</span>
+          </div>
+          <div class="stat">
+            <strong>full-stack</strong>
+            <span>backend · frontend · AI · infra</span>
+          </div>
+          <div class="stat">
+            <strong>0 → 1</strong>
+            <span>от прототипа до деплоя и поддержки</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 / Услуги</span>
+          <h2>Что можно заказать</h2>
+          <p>Четыре понятных направления. Если задачи нет в списке — напишите, разберусь и предложу решение.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-num">01</div>
+            <h3>AI-автоматизация и интеграции</h3>
+            <p>Связываю сайт, Telegram, CRM и нейросети в один процесс, который убирает ручную работу.</p>
+            <ul class="check-list">
+              <li>n8n / Make, вебхуки, очереди</li>
+              <li>LLM-ассистенты, RAG по базе знаний</li>
+              <li>Парсеры, отчёты, синхронизация CRM</li>
+            </ul>
+            <div class="service-meta"><span>от 25 000 ₽</span><span>5–10 дней</span></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-num">02</div>
+            <h3>Telegram-боты и Mini Apps</h3>
+            <p>Боты для заявок, записи, оплат и поддержки: с админкой, аналитикой и интеграцией с вашими системами.</p>
+            <ul class="check-list">
+              <li>Сценарии, кнопки, платежи, роли</li>
+              <li>Админ-панель и уведомления</li>
+              <li>CRM, Google Sheets, Notion, 1С</li>
+            </ul>
+            <div class="service-meta"><span>от 20 000 ₽</span><span>5–12 дней</span></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-num">03</div>
+            <h3>Веб-приложения и MVP</h3>
+            <p>Личные кабинеты, дашборды, маркетплейсы, SaaS и внутренние инструменты под ключ.</p>
+            <ul class="check-list">
+              <li>Next.js + FastAPI + PostgreSQL</li>
+              <li>Авторизация, оплаты, роли, RLS</li>
+              <li>Деплой, CI, тесты, мониторинг</li>
+            </ul>
+            <div class="service-meta"><span>от 90 000 ₽</span><span>2–5 недель</span></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-num">04</div>
+            <h3>Аудит, починка и поддержка</h3>
+            <p>Разбираю чужой код и «вайбкод»: нахожу баги, утечки и узкие места, довожу до рабочего состояния.</p>
+            <ul class="check-list">
+              <li>Аудит кода и безопасности</li>
+              <li>Рефакторинг, тесты, исправление багов</li>
+              <li>Деплой и ежемесячная поддержка</li>
+            </ul>
+            <div class="service-meta"><span>от 10 000 ₽</span><span>2–7 дней</span></div>
+          </article>
+        </div>
+        <p class="section-note reveal">Цены ориентировочные. Точную смету, срок и состав работ фиксирую после короткого разбора задачи. Предоплата 30–50%, работаю по этапам.</p>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 / Кейсы</span>
+          <h2>Проекты, которые можно открыть и проверить</h2>
+          <p>Не концепты ради галочки: код, тесты, архитектурные решения и живые демо там, где они есть.</p>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card featured reveal">
+            <div class="case-main">
+              <div class="case-top">
+                <span class="case-tag">SaaS · Multi-tenant</span>
+                <span class="case-year">2026</span>
+              </div>
+              <h3>menio — QR-меню, заказы и платежи для ресторанов</h3>
+              <p>Мультитенантный SaaS: гость сканирует QR, заказывает и платит, заказ уходит на кухню в POS. Изоляция арендаторов — на уровне PostgreSQL через <code>FORCE ROW LEVEL SECURITY</code>, платежи — append-only журнал.</p>
+              <ul class="case-points">
+                <li>Каталог, корзина, заказ, оплата и фискальный чек</li>
+                <li>Контрактные тесты POS-адаптеров: Poster, iiko, reference</li>
+                <li>FastAPI + SQLAlchemy 2 + Next.js 16, CI: ruff, mypy, pytest, eslint, tsc, vitest</li>
+              </ul>
+              <div class="chips">
+                <span>FastAPI</span><span>PostgreSQL RLS</span><span>SQLAlchemy 2</span><span>Next.js 16</span><span>Redis</span><span>MinIO</span>
+              </div>
+              <div class="case-links">
+                <a href="https://github.com/ArturoProfePro/menio" target="_blank" rel="noopener">GitHub →</a>
+                <a href="https://menio-admin.vercel.app/login" target="_blank" rel="noopener">Живой кабинет →</a>
+                <a href="https://menio-guest-beta.vercel.app" target="_blank" rel="noopener">Гостевое меню →</a>
+              </div>
+            </div>
+            <div class="case-side">
+              <div class="case-metric"><strong>218</strong><span>backend-тестов, включая RLS-изоляцию и query-count</span></div>
+              <div class="case-metric"><strong>3</strong><span>POS-адаптера под одним контрактом</span></div>
+              <div class="case-metric"><strong>RLS</strong><span>изоляция данных на уровне Postgres</span></div>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-top">
+              <span class="case-tag">Backend · API</span>
+              <span class="case-year">2026</span>
+            </div>
+            <h3>youtube-backend — видео-платформа как модульный монолит</h3>
+            <p>API для платформы с каналами, загрузками, лентой, лайками, комментариями, плейлистами и историей просмотра.</p>
+            <ul class="case-points">
+              <li>Вертикальные слайсы: user / video / comment</li>
+              <li>Правило «без импортов моделей между модулями» проверяется тестом</li>
+              <li>JWT access/refresh, Redis, S3/MinIO, Alembic, Prometheus</li>
+            </ul>
+            <div class="chips"><span>FastAPI</span><span>SQLAlchemy 2</span><span>PostgreSQL</span><span>Redis</span><span>Dishka</span><span>pytest</span></div>
+            <div class="case-metric inline"><strong>123</strong><span>теста на реальных Postgres и Redis</span></div>
+            <div class="case-links">
+              <a href="https://github.com/ArturoProfePro/youtube-backend" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-top">
+              <span class="case-tag">Frontend · E-commerce</span>
+              <span class="case-year">2026</span>
+            </div>
+            <h3>xconnect-rework — B2B-каталог оптоволоконного оборудования</h3>
+            <p>Реворк каталога xconnect.kz: каталог, поиск, карточки товаров, заявки и адаптив под мобильные.</p>
+            <ul class="case-points">
+              <li>Next.js 16 App Router, RSC, React 19</li>
+              <li>Prisma 7 + PostgreSQL, валидация zod на границах</li>
+              <li>Vitest + Playwright + axe WCAG-проверки</li>
+            </ul>
+            <div class="chips"><span>Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Prisma 7</span><span>Tailwind 4</span></div>
+            <div class="case-metric inline"><strong>76</strong><span>тестов: 48 unit + 28 e2e</span></div>
+            <div class="case-links">
+              <a href="https://github.com/ArturoProfePro/xconnect-rework" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-top">
+              <span class="case-tag">AI · RAG</span>
+              <span class="case-year">2026</span>
+            </div>
+            <h3>ED-Tech RAG-ассистент по учебным материалам</h3>
+            <p>Хакатонный сервис: загружаешь PDF/DOCX/TXT в корпус — задаёшь вопросы, получаешь ответы со ссылками на источники.</p>
+            <ul class="case-points">
+              <li>FastAPI + Gemini File Search, корпуса, загрузка и удаление файлов</li>
+              <li>Чат с RAG или без, ответы с опорой на источники и fallback на обычный чат</li>
+              <li>Статический веб-интерфейс без сборки</li>
+            </ul>
+            <div class="chips"><span>Python</span><span>FastAPI</span><span>Gemini</span><span>RAG</span><span>Pydantic</span></div>
+            <div class="case-links">
+              <a href="https://github.com/ArturoProfePro/hackathon" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-top">
+              <span class="case-tag">Java · Minecraft Mod</span>
+              <span class="case-year">2026</span>
+            </div>
+            <h3>SpellLearn — обучение через Minecraft</h3>
+            <p>Универсальный learning-движок для Forge 1.20.1: английский IELTS и немецкий B1→B2, интеграция с Iron's Spells и Pufferfish's Skills.</p>
+            <ul class="case-points">
+              <li>399 Reading и 113 Listening тестов, 359 Writing-тем, 586 Speaking-промптов</li>
+              <li>160 слов на трек, Anki-интервалы, Active Recall</li>
+              <li>AI-настройки: Gemini, Groq, OpenAI-совместимые API; озвучка TTS</li>
+            </ul>
+            <div class="chips"><span>Java</span><span>Forge</span><span>FTB Quests</span><span>Vosk</span><span>Gradle</span></div>
+            <div class="case-links">
+              <a href="https://github.com/ArturoProfePro/SpellLearn" target="_blank" rel="noopener">GitHub →</a>
+              <a href="https://github.com/ArturoProfePro/SpellLearn/releases" target="_blank" rel="noopener">Релизы →</a>
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-top">
+              <span class="case-tag">Hardware · C++</span>
+              <span class="case-year">2025</span>
+            </div>
+            <h3>Self-balancing robot на Arduino Uno</h3>
+            <p>Двухколёсный робот, который держит вертикаль, едет по Bluetooth-командам и телеметрии.</p>
+            <ul class="case-points">
+              <li>MPU6050 DMP на 100 Гц, квадратурные энкодеры</li>
+              <li>Каскадный PID: угол + скорость/позиция</li>
+              <li>PWM-моторы, мёртвая зона, SoftwareSerial Bluetooth</li>
+            </ul>
+            <div class="chips"><span>C++</span><span>Arduino</span><span>PlatformIO</span><span>MPU6050</span><span>PID</span></div>
+            <div class="case-metric inline"><strong>100 Гц</strong><span>частота контура стабилизации</span></div>
+            <div class="case-links">
+              <a href="https://github.com/ArturoProfePro/SelfBalancig-Robot" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="live-strip reveal">
+          <div class="live-head">
+            <h3>Ещё живые проекты</h3>
+            <p>Можно открыть прямо сейчас:</p>
+          </div>
+          <div class="live-links">
+            <a class="live-card" href="https://vocalremover-web.vercel.app" target="_blank" rel="noopener">
+              <span class="live-tag">Web · AI audio</span>
+              <strong>Минусовка</strong>
+              <span>Разделение трека на вокал и инструментал: файл или ссылка YouTube, облачная GPU-обработка, MP3 на выходе.</span>
+              <em>Открыть →</em>
+            </a>
+            <a class="live-card" href="https://engnovate-obliteration.vercel.app" target="_blank" rel="noopener">
+              <span class="live-tag">Next.js · EdTech</span>
+              <strong>Engnovate Offline Library</strong>
+              <span>Офлайн-библиотека IELTS: тренировочные Reading/Listening тесты, серверная проверка, SRS.</span>
+              <em>Открыть →</em>
+            </a>
+            <a class="live-card" href="https://menio-admin.vercel.app/login" target="_blank" rel="noopener">
+              <span class="live-tag">SaaS · Demo</span>
+              <strong>menio — кабинет владельца</strong>
+              <span>Демо-кабинет и гостевое меню ресторана. Демо-доступ: тенант <code>aurum</code>, <code>owner@aurum.test</code> / <code>demo</code>.</span>
+              <em>Открыть →</em>
+            </a>
+          </div>
+          <p class="live-note">Также в работе: <strong>ClipRadar</strong> — детектор Twitch-хайлайтов и рендер 9:16 (332 теста), <strong>ytb-conveyor</strong> — медиа-пайплайн (980 тестов). Приватные проекты — покажу по запросу.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 / Стек</span>
+          <h2>Чем собираю</h2>
+          <p>Выбираю инструменты под задачу, а не наоборот. Ниже — то, что реально используется в проектах.</p>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-card reveal">
+            <h3>Backend &amp; данные</h3>
+            <div class="chips"><span>Python 3.13</span><span>FastAPI</span><span>SQLAlchemy 2</span><span>Pydantic v2</span><span>Dishka</span><span>Alembic</span><span>PostgreSQL</span><span>Redis</span><span>S3 / MinIO</span></div>
+          </div>
+          <div class="stack-card reveal">
+            <h3>Frontend</h3>
+            <div class="chips"><span>TypeScript</span><span>React 19</span><span>Next.js 16</span><span>Tailwind 4</span><span>Prisma 7</span><span>zod</span><span>Vitest</span><span>Playwright</span></div>
+          </div>
+          <div class="stack-card reveal">
+            <h3>AI &amp; автоматизация</h3>
+            <div class="chips"><span>Gemini API</span><span>OpenAI API</span><span>Claude / Codex</span><span>RAG / File Search</span><span>n8n</span><span>Telegram Bot API</span><span>ffmpeg</span><span>whisper</span></div>
+          </div>
+          <div class="stack-card reveal">
+            <h3>Инфраструктура</h3>
+            <div class="chips"><span>Docker Compose</span><span>GitHub Actions</span><span>Vercel</span><span>Cloudflare R2</span><span>Neon</span><span>Linux / VPS</span><span>Git</span></div>
+          </div>
+          <div class="stack-card reveal">
+            <h3>Ещё</h3>
+            <div class="chips"><span>C++ / Arduino</span><span>Java / Forge</span><span>Lua / Neovim</span><span>GDScript</span><span>Processing</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 / Процесс</span>
+          <h2>Как проходит работа</h2>
+          <p>Прозрачно и без сюрпризов: вы видите прогресс и знаете, за что платите.</p>
+        </div>
+        <div class="process-grid">
+          <div class="process-step reveal"><span>01</span><h3>Разбор задачи</h3><p>15–20 минут переписки или созвона. Фиксируем результат, ограничения, срок и бюджет.</p></div>
+          <div class="process-step reveal"><span>02</span><h3>План и смета</h3><p>Присылаю короткий план: этапы, что входит, что нужно от вас, цена и дата демо.</p></div>
+          <div class="process-step reveal"><span>03</span><h3>Итерации с демо</h3><p>Работаю короткими этапами. После каждого — ссылка на демо или запись экрана, чтобы вы могли проверить.</p></div>
+          <div class="process-step reveal"><span>04</span><h3>Запуск и передача</h3><p>Деплой, инструкция, доступы, код в вашем репозитории. По желанию — поддержка и развитие.</p></div>
+        </div>
+        <div class="included reveal">
+          <h3>Что входит в проект</h3>
+          <ul>
+            <li>Код в вашем GitHub / GitLab с историей коммитов</li>
+            <li>README и инструкция по запуску и деплою</li>
+            <li>Тесты критичных сценариев и проверка безопасности базовых вещей</li>
+            <li>Помощь с деплоем или деплой под ключ</li>
+            <li>Фиксированные этапы и оплата без предоплаты 100%</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">05 / FAQ</span>
+          <h2>Частые вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <details class="reveal" open>
+            <summary>Вы правда делаете это с помощью ИИ?</summary>
+            <p>Да, ИИ — мой основной инструмент ускорения. Но результат — не «сгенерированный сайт», а проверенный код: я читаю diff, пишу тесты, проверяю безопасность, граничные случаи и деплой. В кейсах выше это видно по тестам и архитектуре.</p>
+          </details>
+          <details class="reveal">
+            <summary>Что нужно, чтобы начать?</summary>
+            <p>Опишите задачу в двух-трёх предложениях: что есть сейчас, что должно получиться и к какому сроку. Если есть референсы, доступы или черновик ТЗ — приложите. Дальше я задам уточняющие вопросы и пришлю план.</p>
+          </details>
+          <details class="reveal">
+            <summary>Как вы работаете с оплатой?</summary>
+            <p>Для проектов — этапами: 30–50% предоплата, остальное по мере сдачи этапов. Для небольших задач можно через безопасную сделку биржи. Работаю как самозанятый / по договору, детали обсуждаем.</p>
+          </details>
+          <details class="reveal">
+            <summary>А если результат не понравится?</summary>
+            <p>Поэтому работаем короткими итерациями с демо: вы видите промежуточный результат и корректируете направление до финала. Объём правок в рамках согласованного ТЗ фиксируется заранее.</p>
+          </details>
+          <details class="reveal">
+            <summary>Можете доделать проект, который уже начали другим ИИ?</summary>
+            <p>Да. Это отдельная услуга: сначала аудит кода и безопасности, затем план починки. Часто проще и дешевле починить и покрыть тестами, чем переписывать с нуля — но скажу честно, если проще переписать.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <span class="eyebrow">06 / Контакты</span>
+            <h2>Расскажите, что нужно собрать</h2>
+            <p>Опишите задачу в двух сообщениях — вернусь с планом, сроком и ценой. Обычно отвечаю в течение рабочего дня.</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary btn-large" href="mailto:arturopro340@gmail.com?subject=%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D0%BF%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE&body=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83%3A%0A%0A">Написать на почту</a>
+              <a class="btn btn-ghost btn-large" href="https://github.com/ArturoProfePro" target="_blank" rel="noopener">GitHub</a>
+              <button class="btn btn-ghost btn-large" id="copy-email" data-email="arturopro340@gmail.com" type="button">Скопировать email</button>
+              <a class="btn btn-ghost btn-large" href="artur-one-pager.pdf" target="_blank" rel="noopener">One-pager PDF</a>
+            </div>
+            <p class="contact-small">arturopro340@gmail.com · <a href="https://github.com/ArturoProfePro" target="_blank" rel="noopener">github.com/ArturoProfePro</a></p>
+          </div>
+          <div class="contact-terminal" aria-hidden="true">
+            <div class="terminal-bar"><i></i><i></i><i></i><span>~/brief</span></div>
+            <pre><code><span class="c-muted">$</span> cat task.md
+<span class="c-accent">## Задача</span>
+Нужен Telegram-бот записи + админка,
+интеграция с Google Calendar.
+
+<span class="c-accent">## Срок</span>
+7–10 дней
+
+<span class="c-muted">$</span> artur --reply
+<span class="c-accent">→ план, смета и дата демо</span>
+<span class="cursor">▌</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2027</span> Artur · AI-native full-stack</span>
+      <div class="footer-links">
+        <a href="https://github.com/ArturoProfePro" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:arturopro340@gmail.com">Email</a>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
