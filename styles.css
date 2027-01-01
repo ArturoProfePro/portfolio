@@ -258,6 +258,7 @@ code { font-family: var(--font-mono); font-size: 0.86em; background: rgba(13, 54
 .extra-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
 .extra-links a { font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; color: var(--ink); background: var(--lime); border: 1px solid var(--lime); border-radius: 9px; padding: 9px 12px; transition: transform 0.18s ease, background 0.18s ease; }
 .extra-links a:hover { transform: translate(-2px, -2px); background: var(--cream); }
+.extra-links span { font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; color: var(--cream); border: 1px dashed rgba(201, 242, 79, 0.55); border-radius: 9px; padding: 9px 12px; white-space: nowrap; }
 
 /* ============ Process ============ */
 .section-process { background: var(--ink); color: var(--cream); }
