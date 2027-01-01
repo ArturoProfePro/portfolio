@@ -284,7 +284,7 @@
           <p>Это публичные проекты, по которым видно, как я работаю с данными, безопасностью, платежами и тестами. Не концепты ради галочки.</p>
         </div>
         <div class="cases-grid">
-          <article class="case-card case-featured reveal">
+          <article class="case-card featured reveal">
             <div class="case-main">
               <div class="case-top"><span class="case-tag">SaaS · PostgreSQL RLS · Платежи</span><span class="case-year">2026</span></div>
               <h3>menio — SaaS для ресторанов: QR-меню, заказы и платежи</h3>
@@ -303,20 +303,45 @@
               <div class="case-metric"><strong>RLS</strong><span>изоляция данных на уровне Postgres</span></div>
             </div>
           </article>
+
+          <article class="case-card reveal">
+            <div class="case-top"><span class="case-tag">AI-автоматизация · Guardrails · PostgreSQL</span><span class="case-year">2027</span></div>
+            <h3>FollowUp Copilot — AI-план касаний для B2B-продаж</h3>
+            <p>Загружает базу компаний, применяет жёсткие правила (стоп-лист, связанные группы, частота касаний, рабочие дни) и готовит план касаний с двумя вариантами письма. LLM не может изменить решение движка или выдумать цифры; автоотправки нет — финальное решение за менеджером.</p>
+            <ul class="case-points">
+              <li>285 тестов: правила, импорт CSV/XLSX, guardrails, API, e2e и 30 golden-кейсов</li>
+              <li>Числа, даты и ссылки сверяются с исходными данными; при нарушении — <code>needs_review</code></li>
+              <li>Next.js 16, PostgreSQL 18 + Drizzle, Zod, ExcelJS, Playwright + axe</li>
+            </ul>
+            <div class="chips"><span>Next.js 16</span><span>PostgreSQL</span><span>Drizzle</span><span>LLM API</span><span>Zod</span><span>Playwright</span></div>
+            <div class="case-links"><a href="https://github.com/ArturoProfePro/followup-copilot" target="_blank" rel="noopener">GitHub, скриншоты и README →</a></div>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-top"><span class="case-tag">AI-медиа · Telegram Mini App · GPU-очередь</span><span class="case-year">2027</span></div>
+            <h3>Vocalremover — вокал и минус из аудио: CLI, бот и Mini App</h3>
+            <p>Сервис разделения аудио на вокал и инструментал: локальный GPU-инференс на audio-separator или облачная очередь через MVSEP API. Telegram-бот и Mini App дают выбрать модель, подмешать вокал, изменить громкость и скачать стемы без повторного разделения.</p>
+            <ul class="case-points">
+              <li>Профили fast / balanced / quality, ансамбли моделей и кэш стемов для мгновенных пересборок</li>
+              <li>Очередь на VPS: токены, Telegram initData auth, опциональный Colab fallback</li>
+              <li>19 unit-тестов; Python 3.14, PyTorch, audio-separator, ffmpeg, Telegram Bot API</li>
+            </ul>
+            <div class="chips"><span>Python</span><span>PyTorch</span><span>audio-separator</span><span>Telegram Bot</span><span>Mini App</span><span>Docker</span></div>
+            <div class="case-links"><a href="https://github.com/ArturoProfePro/vocalremover" target="_blank" rel="noopener">GitHub и README →</a></div>
+          </article>
         </div>
 
         <div class="extra-projects reveal">
           <div class="extra-copy">
-            <span class="mono-label">Сейчас в работе</span>
-            <h3>Новые публичные кейсы — в разработке</h3>
-            <p>AI App Rescue audit, FollowUp Copilot для B2B-продаж и Spec2Sheet (PDF → Excel). Живые демо, метрики и разборы появятся здесь после запуска.</p>
+            <span class="mono-label">Дальше в работе</span>
+            <h3>Следующие публичные кейсы</h3>
+            <p>AI App Rescue audit и Spec2Sheet (PDF → Excel). Публичные кейсы и разборы появятся здесь после запуска.</p>
           </div>
           <div class="extra-links">
             <span>AI App Rescue audit</span>
-            <span>FollowUp Copilot</span>
             <span>Spec2Sheet</span>
           </div>
-        </div>        </div>
+        </div>
       </div>
     </section>
 
